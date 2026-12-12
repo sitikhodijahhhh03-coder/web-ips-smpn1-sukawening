@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>👩‍🏫 Tim Pembuat — Media Pembelajaran IPS | SMPN 1 Sukawening</title>
+  <meta name="description" content="Tim Pengembang Media Pembelajaran IPS SMP Negeri 1 Sukawening." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+
+  <header class="navbar-wrap" id="top">
+    <div class="navbar container">
+      <a href="index.html" class="brand">
+        <img src="images/logo-smpn1.png" alt="Logo SMPN 1 Sukawening" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-title">SMPN 1 Sukawening</span>
+          <span class="brand-sub">Sekolah HEBAT • Belajar Seru</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu navigasi" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navigasi Utama">
+        <a href="index.html" class="nav-link">🏫 Profil Sekolah</a>
+        <a href="tujuan-video.html" class="nav-link">🎯 Tujuan</a>
+        <a href="profil-pembuat.html" class="nav-link active">👩‍🏫 Tim Pembuat</a>
+        <a href="absensi-evaluasi.html" class="nav-link">📝 Absensi</a>
+        <a href="materi-kuis.html" class="nav-link">📚 Materi &amp; Kuis</a>
+        <a href="penilaian-web.html" class="nav-link nav-link-highlight">⭐ Penilaian Web</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container page-banner-inner fade-up">
+      <span class="hero-pill">Tim Hebat</span>
+      <h1>👩‍🏫 Profil Pembuat Media</h1>
+      <p>Kenalan dengan tim pengembang media pembelajaran IPS yang ramah dan kreatif!</p>
+    </div>
+    <div class="wave-divider" aria-hidden="true">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
+        <path fill="#FFFBEB" d="M0,40 C300,0 600,80 900,32 C1150,0 1320,56 1440,40 L1440,80 L0,80 Z"></path>
+      </svg>
+    </div>
+  </section>
+
+  <main>
+    <section class="section section-cream">
+      <div class="container">
+        <div class="creators-grid fade-up">
+          <div class="creator-card">
+            <div class="hijabi-avatar">
+              <img src="images/anisa.png" alt="Foto Anisa Munawaroh" class="creator-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+              <svg viewBox="0 0 100 100" style="display:none;" aria-hidden="true">
+                <circle cx="50" cy="50" r="48" fill="#D1FAE5" />
+                <path d="M24 88c0-18 11-28 26-28s26 10 26 28" fill="#10B981" />
+                <path d="M26 50c0-16 11-28 24-28s24 12 24 28c0 12-4 22-8 28H34c-4-6-8-16-8-28z" fill="#059669" />
+                <circle cx="50" cy="48" r="15" fill="#FDE68A" />
+                <circle cx="44" cy="46" r="2" fill="#1E293B" />
+                <circle cx="56" cy="46" r="2" fill="#1E293B" />
+                <circle cx="40" cy="51" r="2.5" fill="#FDA4AF" />
+                <circle cx="60" cy="51" r="2.5" fill="#FDA4AF" />
+                <path d="M45 53c3 3 7 3 10 0" stroke="#1E293B" stroke-width="2" stroke-linecap="round" fill="none" />
+              </svg>
+            </div>
+            <h3>Anisa Munawaroh</h3>
+            <span class="creator-role">24842072001</span>
+          </div>
+
+          <div class="creator-card">
+            <div class="hijabi-avatar">
+              <img src="images/nadya.png" alt="Foto Nadya Azzahra" class="creator-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+              <svg viewBox="0 0 100 100" style="display:none;" aria-hidden="true">
+                <circle cx="50" cy="50" r="48" fill="#DBEAFE" />
+                <path d="M24 88c0-18 11-28 26-28s26 10 26 28" fill="#3B82F6" />
+                <path d="M26 50c0-16 11-28 24-28s24 12 24 28c0 12-4 22-8 28H34c-4-6-8-16-8-28z" fill="#2563EB" />
+                <circle cx="50" cy="48" r="15" fill="#FDE68A" />
+                <circle cx="44" cy="46" r="2" fill="#1E293B" />
+                <circle cx="56" cy="46" r="2" fill="#1E293B" />
+                <circle cx="40" cy="51" r="2.5" fill="#FDA4AF" />
+                <circle cx="60" cy="51" r="2.5" fill="#FDA4AF" />
+                <path d="M45 53c3 3 7 3 10 0" stroke="#1E293B" stroke-width="2" stroke-linecap="round" fill="none" />
+              </svg>
+            </div>
+            <h3>Nadya Azzahra</h3>
+            <span class="creator-role">24842072007</span>
+          </div>
+
+          <div class="creator-card">
+            <div class="hijabi-avatar">
+              <img src="images/ranti.png" alt="Foto Ranti Pebriani" class="creator-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+              <svg viewBox="0 0 100 100" style="display:none;" aria-hidden="true">
+                <circle cx="50" cy="50" r="48" fill="#FEF3C7" />
+                <path d="M24 88c0-18 11-28 26-28s26 10 26 28" fill="#F59E0B" />
+                <path d="M26 50c0-16 11-28 24-28s24 12 24 28c0 12-4 22-8 28H34c-4-6-8-16-8-28z" fill="#D97706" />
+                <circle cx="50" cy="48" r="15" fill="#FDE68A" />
+                <circle cx="44" cy="46" r="2" fill="#1E293B" />
+                <circle cx="56" cy="46" r="2" fill="#1E293B" />
+                <circle cx="40" cy="51" r="2.5" fill="#FDA4AF" />
+                <circle cx="60" cy="51" r="2.5" fill="#FDA4AF" />
+                <path d="M45 53c3 3 7 3 10 0" stroke="#1E293B" stroke-width="2" stroke-linecap="round" fill="none" />
+              </svg>
+            </div>
+            <h3>Ranti Pebriani</h3>
+            <span class="creator-role">24842071005</span>
+          </div>
+
+          <div class="creator-card">
+            <div class="hijabi-avatar">
+              <img src="images/ryana.png" alt="Foto Ryana Desmayanti" class="creator-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+              <svg viewBox="0 0 100 100" style="display:none;" aria-hidden="true">
+                <circle cx="50" cy="50" r="48" fill="#FCE7F3" />
+                <path d="M24 88c0-18 11-28 26-28s26 10 26 28" fill="#EC4899" />
+                <path d="M26 50c0-16 11-28 24-28s24 12 24 28c0 12-4 22-8 28H34c-4-6-8-16-8-28z" fill="#DB2777" />
+                <circle cx="50" cy="48" r="15" fill="#FDE68A" />
+                <circle cx="44" cy="46" r="2" fill="#1E293B" />
+                <circle cx="56" cy="46" r="2" fill="#1E293B" />
+                <circle cx="40" cy="51" r="2.5" fill="#FDA4AF" />
+                <circle cx="60" cy="51" r="2.5" fill="#FDA4AF" />
+                <path d="M45 53c3 3 7 3 10 0" stroke="#1E293B" stroke-width="2" stroke-linecap="round" fill="none" />
+              </svg>
+            </div>
+            <h3>Ryana Desmayanti</h3>
+            <span class="creator-role">24842071003</span>
+          </div>
+
+          <div class="creator-card">
+            <div class="hijabi-avatar">
+              <img src="images/salwa.png" alt="Foto Salwa Rihadatun Nazmi" class="creator-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+              <svg viewBox="0 0 100 100" style="display:none;" aria-hidden="true">
+                <circle cx="50" cy="50" r="48" fill="#CCFBF1" />
+                <path d="M24 88c0-18 11-28 26-28s26 10 26 28" fill="#14B8A6" />
+                <path d="M26 50c0-16 11-28 24-28s24 12 24 28c0 12-4 22-8 28H34c-4-6-8-16-8-28z" fill="#0D9488" />
+                <circle cx="50" cy="48" r="15" fill="#FDE68A" />
+                <circle cx="44" cy="46" r="2" fill="#1E293B" />
+                <circle cx="56" cy="46" r="2" fill="#1E293B" />
+                <circle cx="40" cy="51" r="2.5" fill="#FDA4AF" />
+                <circle cx="60" cy="51" r="2.5" fill="#FDA4AF" />
+                <path d="M45 53c3 3 7 3 10 0" stroke="#1E293B" stroke-width="2" stroke-linecap="round" fill="none" />
+              </svg>
+            </div>
+            <h3>Salwa Rihadatun Nazmi</h3>
+            <span class="creator-role">24842071002</span>
+          </div>
+
+          <div class="creator-card">
+            <div class="hijabi-avatar">
+              <img src="images/siti.png" alt="Foto Siti Khodijah" class="creator-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+              <svg viewBox="0 0 100 100" style="display:none;" aria-hidden="true">
+                <circle cx="50" cy="50" r="48" fill="#E0E7FF" />
+                <path d="M24 88c0-18 11-28 26-28s26 10 26 28" fill="#6366F1" />
+                <path d="M26 50c0-16 11-28 24-28s24 12 24 28c0 12-4 22-8 28H34c-4-6-8-16-8-28z" fill="#4F46E5" />
+                <circle cx="50" cy="48" r="15" fill="#FDE68A" />
+                <circle cx="44" cy="46" r="2" fill="#1E293B" />
+                <circle cx="56" cy="46" r="2" fill="#1E293B" />
+                <circle cx="40" cy="51" r="2.5" fill="#FDA4AF" />
+                <circle cx="60" cy="51" r="2.5" fill="#FDA4AF" />
+                <path d="M45 53c3 3 7 3 10 0" stroke="#1E293B" stroke-width="2" stroke-linecap="round" fill="none" />
+              </svg>
+            </div>
+            <h3>Siti Khodijah</h3>
+            <span class="creator-role">24842073007</span>
+          </div>
+        </div>
+
+        <div class="page-pager">
+          <a href="tujuan-video.html" class="btn btn-pager-prev">← 🎯 Tujuan</a>
+          <a href="absensi-evaluasi.html" class="btn btn-pager-next">Selanjutnya: 📝 Absensi →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="mascot-widget" id="mascotWidget">
+    <div class="mascot-bubble" id="mascotBubble">
+      <span id="mascotText">Salam kenal dari Tim Pembuat! 👩‍🏫</span>
+    </div>
+    <button type="button" class="mascot-btn" id="mascotBtn" aria-label="Maskot penyemangat SMPN 1 Sukawening">
+      <svg viewBox="0 0 80 80" width="64" height="64" aria-hidden="true">
+        <circle cx="40" cy="40" r="38" fill="#10B981" stroke="#FFFFFF" stroke-width="3" />
+        <path d="M22 72c0-13 8-20 18-20s18 7 18 20" fill="#FFFFFF" />
+        <polygon points="40,53 37,65 40,68 43,65" fill="#3B82F6" />
+        <circle cx="40" cy="34" r="15" fill="#FDE68A" />
+        <path d="M25 32c0-10 7-16 15-16s15 6 15 16c-4-5-9-7-15-7s-11 2-15 7z" fill="#1E293B" />
+        <circle cx="35" cy="34" r="2.2" fill="#1E293B" />
+        <circle cx="45" cy="34" r="2.2" fill="#1E293B" />
+        <circle cx="31" cy="38" r="2.5" fill="#FDA4AF" />
+        <circle cx="49" cy="38" r="2.5" fill="#FDA4AF" />
+        <path d="M35 40c2.5 3 7.5 3 10 0" stroke="#1E293B" stroke-width="2" stroke-linecap="round" fill="none" />
+      </svg>
+    </button>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <h4>🏫 SMP Negeri 1 Sukawening</h4>
+        <p>Jalan Lapang Trikarya, Desa Sukamukti, Kec. Sukawening, Kab. Garut, Jawa Barat 44184</p>
+      </div>
+      <div class="footer-right">
+        <p>&copy; 2026 Media Pembelajaran IPS — Sekolah HEBAT</p>
+        <a href="#top" class="back-top">Kembali ke Atas ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
